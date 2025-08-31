@@ -6,7 +6,7 @@
 - `yt-dlp` backend
 
 ## How I Use It
-- Download dramas/anime from Youtube annd DailyMotion with subtitle support
+- Download dramas/anime from Youtube and DailyMotion with subtitle support
 - Save to `/mnt/external_drive/downloads`
 - Format preference: Best video + English subs
 
